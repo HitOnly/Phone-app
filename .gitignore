@@ -2,3 +2,7 @@ node_modules/
 *.local.json
 bodycam-backup-*.json
 bodycam-import*.json
+workflow/config/requester.json
+__pycache__/
+*.py[cod]
+.pytest_cache/
