@@ -24,8 +24,8 @@ below for each link, one case at a time, and report back in plain language.
 3. Find the agency's records contact (email or portal) on an official government
    page and open that page to verify it. Never use a contact that only appears on a
    third-party site.
-4. Save the research as JSON (keys are listed in `workflow/README` section of the CLI
-   prompt) and run `process-link "<link>" --research-json <file> --contacts-verified --force`.
+4. Save the research as JSON (field names as in `workflow/src/bodycam_workflow/draft.py`
+   and `classify_research` in `cli.py`) and run `process-link "<link>" --research-json <file> --contacts-verified --force`.
 5. EMAIL_READY: show the user the recipient, subject and body, and send with the Gmail
    connector only after they say yes (a standing "send without asking" from the user
    in the current conversation also counts). Then `record-submission <id> email <to> --status EMAIL_SENT`.
