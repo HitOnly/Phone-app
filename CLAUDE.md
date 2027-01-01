@@ -34,6 +34,10 @@ below for each link, one case at a time, and report back in plain language.
 7. Never authorize fees, solve CAPTCHAs, or make legal certifications or sworn
    statements. Queue those for the user with `queue-action`.
 
+Owner's preference: from the phone, send requests by email only. Agencies that need a
+portal or web form are not submitted from here: mark them PORTAL_REQUIRED and keep the
+link and request text for the user to submit later from their PC.
+
 ## Replies
 
 When asked to check for replies, search Gmail for agency responses, match each to a
